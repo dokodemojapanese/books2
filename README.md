@@ -6,3 +6,4 @@ Page images for books in the app.
 - `agr*.json` 日本語版 Ver1.1 / `agrm*.json` ミャンマー語版 Ver1.0 — 農業技能測定試験 テキスト 耕種農業全般 (一般社団法人 全国農業会議所, 許可を得て掲載). Keys = 章-page; the label → file map is `ck` in the app repo `agr.json`.
 - `agf*.json` 日本語版 / `agfm*.json` ミャンマー語版 — 特定技能1号 飲食料品製造業技能測定試験 学習用テキスト 第4版 2024 (OTAFF, 許可を得て掲載); map: `agf.json` ck. A Burmese entry can hold two images.
 - `nk5*.json` (Part 1 / N5) and `nk4*.json` (Part 2 / N4) — にほんごチャレンジ N4・N5 かんじ (アスク出版, 許可を得て掲載). Keys = printed page number; map: `nk5.json` / `nk4.json` ck in the app repo.
+- tkm1–59.json: N1 漢字マスター · မြန်မာ (Dokodemo Style, 471 pages), Premium only
