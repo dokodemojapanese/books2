@@ -8,3 +8,4 @@ Page images for books in the app.
 - `nk5*.json` (Part 1 / N5) and `nk4*.json` (Part 2 / N4) — にほんごチャレンジ N4・N5 かんじ (アスク出版, 許可を得て掲載). Keys = printed page number; map: `nk5.json` / `nk4.json` ck in the app repo.
 - tkm1–59.json: N1 漢字マスター · မြန်မာ (Dokodemo Style, 471 pages), Premium only
 - `pdj1–31.json`: Let's Learn Japanese Picture Dictionary (McGraw-Hill, 許可を得て掲載), 62 PDF pages, two per file; text in the app repo `pdj.json`.
+- `n5tp1–11.json`: はじめての日本語能力試験 N5単語1000 (アークアカデミー編・アスク出版, 許可を得て掲載), 176 PDF pages, 16 per file; text in the app repo `n5t.json`, CD in `audio/n5t01–50.mp3`.
